@@ -1,12 +1,14 @@
-### Никита
+# Hi, I'm Nikita
 
-Android-разработчик. Kotlin, Java, Python, PostgreSQL.
+I'm an Android developer building mobile and cross-platform apps, plus the backends that power them.
 
-**Основные Проекты:**
+**Core stack** · Kotlin, Java, Python, PostgreSQL
 
-- **MPOSService**: платформа обучения для организаций. Android-приложение, веб-версия и сервер на Django
-- **Perfxmance**: платформа живописи с персональными рекомендациями и  компьютерным зрением. Клиент на Kotlin Multiplatform, серверы на Ktor и FastAPI
+## Selected projects
 
-**Контакты:** [Telegram](https://t.me/ThePerfomance)
+- **MPOSService** · A learning platform for organizations with an Android app, a web app, and a Django backend. [Android app](https://github.com/ThePerfomance/MPOSystem) · [Backend](https://github.com/ThePerfomance/MPOSServer)
+- **Perfxmance** · A platform for discovering paintings through personalized recommendations and computer vision. Built with Kotlin Multiplatform, Ktor, and FastAPI.
 
-<img src="assets/runner.svg" alt="Оранжевый персонаж бежит от дня к ночи, перепрыгивает баги, проходит тесты и добегает до ветки main" width="100%">
+[Say hi on Telegram](https://t.me/ThePerfomance)
+
+<img src="assets/runner.svg" alt="Pixel-art runner jumps over bugs, passes tests, and reaches the main branch." width="100%">
